@@ -1,11 +1,11 @@
-<p align="center"><img src="images/banner.png" width="100%" alt="meawGuard's island over three wallpapers: music, speed and prayer times"></p>
-<h1 align="center">meawGuard</h1>
+<p align="center"><img src="images/banner.png" width="100%" alt="Miu's island over three wallpapers: music, tasbih and prayer times"></p>
+<h1 align="center">Miu</h1>
 <p align="center">A network guardian for Windows: see how much internet every program uses, and stop any of them with one click.<br>With a small island at the top of the screen, and a pixel cat in it.</p>
 <p align="center"><a href="../../releases/latest"><b>⬇ Download</b></a> · <a href="README.md">العربية</a> · <a href="CHANGELOG.md">Changelog (Arabic)</a></p>
 
 ![Dashboard](images/dashboard-en.png)
 
-> **State: 3.16, early.** This is the first public release, so expect rough edges. Tell us about problems in [Issues](../../issues).
+> **State: 3.17, early.** Expect rough edges. The program used to be called meawGuard. Tell us about problems in [Issues](../../issues).
 
 ## What it does
 
@@ -19,7 +19,9 @@
 
 ![Capsules](images/capsules-en.png)
 
-**The island** stays at the top of the screen even when the window is closed. Its cat reacts to your network, and it has pages for music and lyrics, prayer times, a translator and widgets.
+**The island** stays at the top of the screen even when the window is closed. Its cat reacts to your network. Point at it and it opens on cards you arrange yourself, with more pages below: prayers with a log, tasbih, Quran radio, music with lyrics, countdowns, notes, a typewriter, clipboard history, a file shelf, screen time, messages, a translator and widgets. You choose which ones show.
+
+![The island's cards](images/island-home-en.png)
 
 **Home network.** See the devices connected at home. Pausing a device or counting its use depends on your router.
 
@@ -31,11 +33,14 @@
 
 Download `meawGuardSetup` from the [latest release](../../releases/latest) and run it. Windows 10 or 11, 64-bit. The file has no commercial certificate, so SmartScreen may warn you.
 
-Later versions arrive by themselves. Each is signed with meawGuard's own key and the program refuses anything else. You can turn automatic updates off.
+Later versions arrive by themselves. The file keeps its old name so that existing copies go on updating. Each version is signed with the program's own key and the program refuses anything else. You can turn automatic updates off.
 
 ## Privacy
 
 - Your measurements and history stay on your PC. There is no account.
+- Clipboard history and screen time are on from the start and stay on your PC. The clipboard is encrypted and skips what a password manager marks as secret, but a password copied from elsewhere is kept. Both can be turned off.
+- Messages shows notifications only from the programs you pick, after you allow it in Windows, and does not store them.
+- Quran radio connects to the station you choose, only while it plays.
 - The translator sends the text you type in it to MyMemory.
 - Off until you turn them on: lyrics (lrclib.net), weather (MET Norway), the cloud assistant (Anthropic) and country lookup (rdap.org).
 - The speed test connects to Cloudflare when you, or an automation you made, run it.
@@ -44,7 +49,8 @@ Later versions arrive by themselves. Each is signed with meawGuard's own key and
 ## Known limits
 
 - Blocking and speed limits need the program to run as administrator.
-- Not every song has lyrics.
+- Not every song has lyrics, and word timing inside a line is an estimate.
+- The file shelf does not convert Word files.
 - Control of home devices has only been tested against a simulation, and is off until you turn it on.
 - Automatic updating is new. If a version does not arrive, download it here and install it over the old one.
 
