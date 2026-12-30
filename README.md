@@ -1,14 +1,27 @@
-<div dir="rtl">
-
-<h1 dir="rtl">حارس شبكتك — meawGuard</h1>
-
-برنامج ويندوز يوريك كل برنامج كم ياخذ من نتك، وتحظره أو تحدد سرعته بضغطة. ومعه جزيرة صغيرة فوق الشاشة فيها قطة بكسل تتفاعل مع شبكتك.
-
-عربي وإنجليزي وفرنسي · ويندوز 10 و11 (64 بت)
+<p align="center"><img src="images/banner.png" width="100%" alt="جزيرة meawGuard على ثلاث خلفيات: الأغاني، والسرعة، ومواقيت الصلاة"></p>
+<h1 align="center">meawGuard</h1>
+<p align="center" dir="rtl">حارس شبكتك على ويندوز: يوريك كل برنامج كم ياخذ من نتك، وتوقفه بضغطة.<br>ومعه جزيرة صغيرة فوق الشاشة فيها قطة بكسل.</p>
+<p align="center"><a href="../../releases/latest"><b>⬇ تحميل</b></a> · <a href="README.en.md">English</a> · <a href="CHANGELOG.md">سجل التغييرات</a></p>
 
 ![الصفحة الرئيسية](images/dashboard-ar.png)
 
-<h2 dir="rtl">الجزيرة</h2>
+<div dir="rtl">
+
+> **الحالة: 3.16، إصدار مبكر.** هذا أول إصدار منشور للناس، فممكن تلقى أشياء تحتاج تعديل. لو صادفتك مشكلة اكتبها في [Issues](../../issues).
+
+<h2 dir="rtl">وش يسوي</h2>
+
+**يراقب الاستهلاك.** سرعة كل برنامج الآن، واستهلاكه اليوم وهذا الشهر، وسجل تقدر ترجع له ساعة بساعة.
+
+**يتحكم.** تحظر برنامجًا أو موقعًا، وتحدد السرعة، وتقطع النت عن كل شيء بزر الطوارئ. وضع الألعاب يهدّي الباقي وأنت تلعب، والمهام التلقائية تسوي هذا كله بمواعيد أو شروط تختارها.
+
+![التطبيقات](images/applications-ar.png)
+
+**الكبسولات** أسفل النافذة: السرعة، والبنق، والساعة، والمحظور، واستهلاك اليوم. أشّر على أي وحدة وتفتح لوحتها.
+
+![الكبسولات](images/capsules-ar.png)
+
+**الجزيرة** فوق الشاشة، حتى لو البرنامج مقفّل. فيها قطة تتحرك حسب اللي يصير في شبكتك، وصفحات:
 
 | الأغاني وكلماتها | مواقيت الصلاة |
 |---|---|
@@ -16,56 +29,39 @@
 | **المترجم** | **الودجت** |
 | ![المترجم](images/island-translate.png) | ![الودجت](images/island-widgets.png) |
 
-- **المترجم**: اكتب أي كلمة أو جملة وتُترجم وأنت تكتب، ويعرف اللغة وحده.
-- **الأغاني**: يتحكم بالأغنية الشغالة على جهازك.
-- **الصلاة**: 34 مدينة، والحساب على جهازك بدون إنترنت.
-- **الشبكة**: السرعة الآن، وأكثر برنامج يستهلك، واختبار السرعة.
+**الشبكة المنزلية.** يوريك الأجهزة المتصلة عندك. إيقاف جهاز أو حساب استهلاكه يعتمد على نوع الراوتر.
 
-<h2 dir="rtl">البرنامج</h2>
+![الشبكة المنزلية](images/home-ar.png)
 
-| | |
-|---|---|
-| ![التطبيقات](images/applications-ar.png) | ![جدار الحماية](images/firewall-ar.png) |
-| ![سجل الاستخدام](images/usage-ar.png) | ![الشبكة المنزلية](images/home-ar.png) |
-| ![الكبسولات](images/capsules-ar.png) | ![الإعدادات](images/settings-ar.png) |
+**على ذوقك.** ثمانية ألوان، وفاتح وغامق، وحركة مرنة أو هادية، وبحث يوصلك لأي إعداد. عربي وإنجليزي وفرنسي.
 
-- استهلاك كل برنامج: الآن، واليوم، والشهر.
-- حظر برنامج أو موقع، وزر يقطع النت كله بضغطة.
-- تحديد سرعة البرامج، ووضع الألعاب، ومهام تلقائية.
-- الشبكة المنزلية: الأجهزة المتصلة عندك. المزايا الأكثر، مثل إيقاف جهاز، تعتمد على نوع الراوتر.
+![الإعدادات](images/settings-ar.png)
 
-<h2 dir="rtl">التحميل</h2>
+<h2 dir="rtl">التحميل والتثبيت</h2>
 
-**أول إصدار للتحميل لم يُنشر بعد.** لما ينزل بتلقاه في صفحة [Releases](../../releases). تثبّته مرة وحدة، وبعدها التحديثات توصلك وحدها.
+1. نزّل `meawGuardSetup` من [آخر إصدار](../../releases/latest).
+2. شغّله ووافق على طلب ويندوز. يحتاج ويندوز 10 أو 11 (64 بت).
+3. ممكن يطلع لك تحذير SmartScreen، لأن الملف غير موقّع بشهادة تجارية.
 
-- الملف غير موقّع بشهادة تجارية، فممكن ويندوز يطلع لك تحذير SmartScreen.
-- كل تحديث موقّع بمفتاح خاص بالبرنامج، والبرنامج يرفض أي ملف ثاني.
+تثبّته مرة وحدة، وبعدها التحديثات توصلك وحدها. كل تحديث موقّع بمفتاح خاص بالبرنامج، ويرفض أي ملف ثاني. تقدر تقفل التحديث التلقائي من الإعدادات.
 
 <h2 dir="rtl">الخصوصية</h2>
 
-- قياساتك وسجلك يبقون على جهازك.
+- قياساتك وسجلك يبقون على جهازك. ما فيه حساب ولا تسجيل.
 - المترجم يرسل النص اللي تكتبه فيه فقط، إلى خدمة MyMemory. لا تكتب فيه شيء سري.
-- كلمات الأغاني (lrclib.net) والطقس (MET Norway) والمساعد السحابي (Anthropic) والبحث عن دولة العنوان (rdap.org): كلها مقفلة لين تشغّلها أنت.
-- البرنامج يسأل GitHub كل ساعة تقريبًا إذا فيه تحديث، وتقدر تقفلها من الإعدادات.
+- هذي مقفلة لين تشغّلها أنت: كلمات الأغاني (lrclib.net)، والطقس (MET Norway)، والمساعد السحابي (Anthropic)، ودولة العنوان (rdap.org).
+- اختبار السرعة يتصل بخوادم Cloudflare لما تشغّله أنت أو مهمة تلقائية.
+- البرنامج يقيس البنق، ويسأل GitHub كل ساعة تقريبًا إذا فيه تحديث.
+
+<h2 dir="rtl">أشياء لازم تعرفها</h2>
+
+- الحظر وتحديد السرعة يحتاجون تشغيل البرنامج كمسؤول.
+- كلمات الأغاني ما تتوفر لكل أغنية.
+- التحكم بأجهزة البيت مختبَر على محاكاة فقط، ومقفل لين تشغّله أنت.
+- التحديث التلقائي جديد. لو ما وصلك إصدار، نزّله من صفحة التحميل وثبّته فوق القديم.
 
 الصور من وضع العرض: الأرقام والأجهزة والأغاني فيها غير حقيقية.
 
+البرنامج مجاني للتحميل، والكود غير منشور. © justcaat
+
 </div>
-
----
-
-# meawGuard (English)
-
-A Windows app that shows how much internet every program uses and lets you block or slow any of them down. A small island at the top of the screen has a pixel cat that reacts to your network, with pages for music, prayer times, a translator and widgets.
-
-Arabic, English and French · Windows 10 and 11 (64-bit)
-
-![Dashboard](images/dashboard-en.png)
-
-![Applications](images/applications-en.png)
-
-- **Download:** the first release is not out yet. It will be on the [Releases](../../releases) page. Install it once; later versions arrive by themselves.
-- **Updates** are signed with meawGuard's own key, and the app refuses anything else. The installer has no commercial certificate, so Windows SmartScreen may warn you.
-- **Privacy:** your measurements and history stay on your PC. The translator sends the text you type in it to MyMemory. Lyrics (lrclib.net), weather (MET Norway), the cloud assistant (Anthropic) and country lookup (rdap.org) are off until you turn them on. The app asks GitHub about once an hour whether there is an update; you can switch that off.
-
-Pictures are from demo mode: the numbers, devices and songs are not real.
