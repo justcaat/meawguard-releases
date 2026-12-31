@@ -5,7 +5,7 @@
 
 ![Dashboard](images/dashboard-en.png)
 
-> **State: 3.17, early.** Expect rough edges. The program used to be called meawGuard. Tell us about problems in [Issues](../../issues).
+> **State: 3.18, early.** Expect rough edges. The program used to be called meawGuard. Tell us about problems in [Issues](../../issues).
 
 ## What it does
 
@@ -19,9 +19,13 @@
 
 ![Capsules](images/capsules-en.png)
 
-**The island** stays at the top of the screen even when the window is closed. Its cat reacts to your network. Point at it and it opens on cards you arrange yourself, with more pages below: prayers with a log, tasbih, Quran radio, music with lyrics, countdowns, notes, a typewriter, clipboard history, a file shelf, screen time, messages, a translator and widgets. You choose which ones show.
+**The island** stays at the top of the screen even when the window is closed. Its cat reacts to your network. Its light changes with what is going on. Point at it and it opens on the cat and your day at a glance (or on cards you arrange yourself), with more pages below: prayers with a log, tasbih, Quran radio, music with lyrics, countdowns, notes, a typewriter, clipboard history, a file shelf, screen time, messages, a translator and widgets. You choose which ones show.
 
-![The island's cards](images/island-home-en.png)
+![The island's first page](images/island-home-en.png)
+
+**Discord.** In a call, see who is talking, mute yourself and leave. When a friend sends you a direct message, answer from the Island without opening Discord. **Limited for now:** until Discord approves the program, only accounts invited to test it can connect.
+
+![A Discord call](images/island-call-en.png)
 
 **Home network.** See the devices connected at home. Pausing a device or counting its use depends on your router.
 
@@ -40,6 +44,7 @@ Later versions arrive by themselves. The file keeps its old name so that existin
 - Your measurements and history stay on your PC. There is no account.
 - Clipboard history and screen time are on from the start and stay on your PC. The clipboard is encrypted and skips what a password manager marks as secret, but a password copied from elsewhere is kept. Both can be turned off.
 - Messages shows notifications only from the programs you pick, after you allow it in Windows, and does not store them.
+- Discord is off until you connect it and agree in Discord. The program sees who is in the call and who is talking, never what is said, and reads the notifications Discord shows you without saving them. Your reply goes out through Discord's official library, which sends Discord data about its own use. Disconnecting deletes the sign-in.
 - Quran radio connects to the station you choose, only while it plays.
 - The translator sends the text you type in it to MyMemory.
 - Off until you turn them on: lyrics (lrclib.net), weather (MET Norway), the cloud assistant (Anthropic) and country lookup (rdap.org).
@@ -50,6 +55,7 @@ Later versions arrive by themselves. The file keeps its old name so that existin
 
 - Blocking and speed limits need the program to run as administrator.
 - Not every song has lyrics, and word timing inside a line is an estimate.
+- A mute set from Miu in a Discord call ends when Miu closes. Ringing calls are answered in Discord.
 - The file shelf does not convert Word files.
 - Control of home devices has only been tested against a simulation, and is off until you turn it on.
 - Automatic updating is new. If a version does not arrive, download it here and install it over the old one.
